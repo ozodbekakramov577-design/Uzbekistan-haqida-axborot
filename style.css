@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#52cf0a;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(135deg,#0099ff,#00cc66);
+    color:rgb(0, 238, 52);
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+nav{
+    background:#23d40c;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:rgb(7, 233, 7);
+    text-decoration:none;
+    padding:15px 20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#00aa55;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:rgb(74, 233, 1);
+}
+
+.hero h2{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.hero input{
+    width:300px;
+    max-width:90%;
+    padding:12px;
+    border:1px solid #01db0cbb;
+    border-radius:5px;
+}
+
+.hero button{
+    padding:12px 20px;
+    background:#0099ff;
+    color:rgba(0, 243, 20, 0.74);
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:#0077cc;
+}
+
+section{
+    padding:50px 20px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.law{
+    background:white;
+    margin-bottom:20px;
+    padding:20px;
+    border-left:6px solid #00aa55;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.08);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    .hero h2{
+        font-size:24px;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    nav a{
+        width:100%;
+        text-align:center;
+        border-bottom:1px solid #333;
+    }
+}
